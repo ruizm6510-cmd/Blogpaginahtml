@@ -1,0 +1,39 @@
+body{
+    background-color: black;
+
+
+}
+
+p{
+    color: aliceblue;
+    text-align: center;
+}
+h1{
+    color: rgb(66, 56, 156);
+    text-align: center;
+}
+h2 {
+    color: aliceblue;
+    text-align: center;
+}
+h3 {
+    color: aliceblue;
+    
+}
+ul{
+    color: aliceblue;
+
+}
+
+a {
+    color: aliceblue;
+}
+img{
+    text-align: center;
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: auto;
+}
