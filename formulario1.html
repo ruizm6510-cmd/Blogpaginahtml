@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Formulario 1</title>
+</head>
+<body>
+    <style>
+body{
+background-color: black;
+color: white;
+}
+
+input, select, button{
+background-color: #222;
+color: white;
+border: 1px solid white;
+}
+</style>
+    <h1>Encuesta sobre Géneros Musicales</h1>
+
+<form action="musica.php" method="post">
+
+<label>Nombre:</label>
+<input type="text" placeholder="Ingrese su nombre" required>
+<br><br>
+
+<label>Correo:</label>
+<input type="email" placeholder="Ingrese su correo" required>
+<br><br>
+
+<label>Fecha de nacimiento:</label>
+<input type="date">
+<br><br>
+
+<label>Género musical favorito:</label>
+<br>
+<input type="radio" name="genero"> Reguetón
+<br>
+<input type="radio" name="genero"> Rock
+<br>
+<input type="radio" name="genero"> Pop
+<br>
+<input type="radio" name="genero"> Salsa
+<br><br>
+
+<label>¿Qué géneros escuchas?</label>
+<br>
+<input type="checkbox"> Reguetón
+<br>
+<input type="checkbox"> Rock
+<br>
+<input type="checkbox"> Pop
+<br>
+<input type="checkbox"> Salsa
+<br><br>
+
+<label>Artista favorito:</label>
+<input type="text" placeholder="Escriba el artista">
+<br><br>
+
+<label>Nivel de gusto por la música (1-10):</label>
+<input type="number" min="1" max="10">
+<br><br>
+
+<label>Color que te recuerda a tu música favorita:</label>
+<input type="color">
+<br><br>
+
+<label>Sube una canción o imagen de tu artista favorito:</label>
+<input type="file">
+<br><br>
+
+<label>Ciudad:</label>
+<select>
+<option>Cali</option>
+<option>Bogotá</option>
+<option>Medellín</option>
+<option>Barranquilla</option>
+<option>Popayan</option>
+<option>Timbio</option>
+</select>
+
+<br><br>
+
+<button type="submit">Enviar Encuesta</button>
+
+</form>
+
+    
+</body>
+</html>

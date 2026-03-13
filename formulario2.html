@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Formulario set y post</title>
+</head>
+<body>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        input, select, button{
+            background-color: #222;
+            color: white;
+            border: 1px solid white;
+            padding: 5px;
+            
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Formulario GET</h2>
+
+    <form action="datos.php" method="get">
+
+        <label>Nombre</label>
+        <input type="text">
+
+        <label>Género musical favorito</label>
+        <input type="text">
+
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <br><br>
+    <hr>
+
+    <h2>Formulario POST</h2>
+
+    <form action="datos.php" method="post">
+
+        <label>Artista favorito</label>
+        <input type="text">
+
+        <label>Género que más escuchas</label>
+        <input type="text">
+
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    
+</body>
+</html>
